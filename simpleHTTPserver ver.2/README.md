@@ -1,3 +1,11 @@
+## Project Team
+
+This project was developed as part of the CS3001 – Computer Networks course at FAST National University, Karachi.
+
+| Team Member | Roll Number |
+|---|---|
+| Ahmed Affan | 24K-0786 |
+| Heo Juseong | 22K-4576 |
 # Local HTTP Data Analyzer and File Transfer
 
 A local educational web server for the CS3001 Computer Networks project. It demonstrates HTTP GET and POST, local static-file serving, text and image analysis, request monitoring, and HTTP-based file upload and download.
