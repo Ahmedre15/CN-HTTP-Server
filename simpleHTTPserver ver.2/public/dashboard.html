@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="In-memory request statistics for the local HTTP server.">
+    <title>Dashboard | Local HTTP Data Analyzer</title>
+    <link rel="icon" href="/favicon.ico?v=2">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="nav-wrap">
+            <a class="brand" href="/">CN Network Lab</a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a href="/">Home</a>
+                <a href="/about.html">About</a>
+                <a href="/dashboard" aria-current="page">Dashboard</a>
+                <a href="/files">File transfer</a>
+            </nav>
+        </div>
+    </header>
+    <main class="page-wrap">
+        <p class="eyebrow">HTTP request monitoring</p>
+        <h1>Server dashboard</h1>
+        <p class="lead">Counters are held in memory and reset whenever the server restarts.</p>
+
+        <h2 class="section-heading">Requests</h2>
+        <section class="stats-grid" aria-label="Request totals">
+            <article class="stat-card"><span class="stat-value">{total_requests}</span><span class="stat-label">Total requests</span></article>
+            <article class="stat-card"><span class="stat-value">{get_requests}</span><span class="stat-label">GET requests</span></article>
+            <article class="stat-card"><span class="stat-value">{post_requests}</span><span class="stat-label">POST requests</span></article>
+            <article class="stat-card"><span class="stat-value">{avg_response_time} ms</span><span class="stat-label">Average Server Processing Time (before response headers)</span></article>
+        </section>
+
+        <h2 class="section-heading">Response statuses</h2>
+        <section class="stats-grid" aria-label="Response status totals">
+            <article class="stat-card"><span class="stat-value">{status_200}</span><span class="stat-label">200 OK - Successful</span></article>
+            <article class="stat-card"><span class="stat-value">{status_201}</span><span class="stat-label">201 - File created</span></article>
+            <article class="stat-card"><span class="stat-value">{status_404}</span><span class="stat-label">404 - Not found</span></article>
+            <article class="stat-card"><span class="stat-value">{status_400}</span><span class="stat-label">400 - Bad request</span></article>
+            <article class="stat-card"><span class="stat-value">{status_413}</span><span class="stat-label">413 - Upload too large</span></article>
+            <article class="stat-card"><span class="stat-value">{status_408}</span><span class="stat-label">408 - Request timeout</span></article>
+            <article class="stat-card"><span class="stat-value">{status_500}</span><span class="stat-label">500 - Server error</span></article>
+        </section>
+        <div class="actions">
+            <a class="btn" href="/dashboard">Refresh counters</a>
+            <a class="btn btn-secondary" href="/">Back home</a>
+        </div>
+    </main>
+    <footer class="site-footer">Basic local monitoring for the Computer Networks project.</footer>
+</body>
+</html>

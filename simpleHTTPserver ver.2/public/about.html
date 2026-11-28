@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Project overview for the local HTTP web server.">
+    <title>About | Local HTTP Data Analyzer</title>
+    <link rel="icon" href="/favicon.ico?v=2">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="nav-wrap">
+            <a class="brand" href="/">CN Network Lab</a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a href="/">Home</a>
+                <a href="/about.html" aria-current="page">About</a>
+                <a href="/dashboard">Dashboard</a>
+                <a href="/files">File transfer</a>
+            </nav>
+        </div>
+    </header>
+    <main class="page-wrap">
+        <section class="panel content-panel">
+            <p class="eyebrow">Project overview</p>
+            <h1>About this project</h1>
+            <p>This educational project demonstrates browser-to-server communication using a locally running Python HTTP server. The browser requests pages and stylesheets with HTTP GET; forms send data to server routes with HTTP POST.</p>
+            <h2>What it demonstrates</h2>
+            <ul>
+                <li>Serving local HTML and CSS resources.</li>
+                <li>Handling GET and POST requests and returning HTTP status codes.</li>
+                <li>Analyzing submitted text and image metadata.</li>
+                <li>Collecting basic in-memory request counters for the dashboard.</li>
+            </ul>
+            <p class="notice"><strong>File transfer:</strong> Files are uploaded and downloaded through HTTP routes handled by this server.</p>
+            <div class="actions">
+                <a class="btn" href="./index.html">Explore the app</a>
+                <a class="btn btn-secondary" href="/dashboard">View dashboard</a>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">Runs locally; it is not intended for public deployment.</footer>
+</body>
+</html>

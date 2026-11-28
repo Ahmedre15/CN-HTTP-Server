@@ -1,0 +1,2 @@
+This is my first FTP upload test.
+Testing file transfer for my Computer Networks project.

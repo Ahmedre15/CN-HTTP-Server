@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Text Results | Local HTTP Data Analyzer</title>
+    <link rel="icon" href="/favicon.ico?v=2">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="nav-wrap">
+            <a class="brand" href="/">CN Network Lab</a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a href="/">Home</a>
+                <a href="/about.html">About</a>
+                <a href="/dashboard">Dashboard</a>
+                <a href="/files">File transfer</a>
+            </nav>
+        </div>
+    </header>
+    <main class="page-wrap">
+        <section class="panel content-panel">
+            <p class="eyebrow">Analysis complete</p>
+            <h1>Text results</h1>
+            <h2>Submitted text</h2>
+            <blockquote class="result-text">{submitted_text}</blockquote>
+            <h2 class="section-heading">Metrics</h2>
+            <ul class="metric-list">
+                <li><strong>{char_count}</strong><span>Characters, including spaces</span></li>
+                <li><strong>{word_count}</strong><span>Words</span></li>
+                <li><strong>{line_count}</strong><span>Lines</span></li>
+            </ul>
+            <div class="actions">
+                <a class="btn" href="/submit.html">Analyze more text</a>
+                <a class="btn btn-secondary" href="/">Home</a>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">Text analysis is performed locally by the server.</footer>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Upload, list, and download files through the local HTTP server.">
+    <title>File Transfer | Local HTTP Data Analyzer</title>
+    <link rel="icon" href="/favicon.ico?v=2">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="nav-wrap">
+            <a class="brand" href="/">CN Network Lab</a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a href="/">Home</a>
+                <a href="/about.html">About</a>
+                <a href="/dashboard">Dashboard</a>
+                <a href="/files" aria-current="page">File transfer</a>
+            </nav>
+        </div>
+    </header>
+    <main class="page-wrap">
+        <section class="panel content-panel">
+            <p class="eyebrow">HTTP POST and GET demonstration</p>
+            <h1>File transfer</h1>
+            <p>Upload a file to this local server, then download it through an HTTP GET request.</p>
+            <p class="form-help">Files are stored persistently in the server's <code>uploads</code> folder. Maximum file size: 25 MiB. Empty files are allowed. Existing files are never overwritten.</p>
+            <p class="notice" role="status">{{UPLOAD_MESSAGE}}</p>
+            <form action="/upload" method="POST" enctype="multipart/form-data">
+                <label for="upload_file"><strong>Select a file</strong></label>
+                <input class="form-control" id="upload_file" type="file" name="upload_file" required>
+                <p class="form-help">Any file type is accepted; upload only files you trust.</p>
+                <button type="submit" class="btn">Upload file</button>
+            </form>
+
+            <h2 class="section-heading">Available files</h2>
+            <ul class="file-list">
+                {{FILE_ROWS}}
+            </ul>
+        </section>
+    </main>
+    <footer class="site-footer">Files are served only through the download route, not as public static files.</footer>
+</body>
+</html>

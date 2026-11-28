@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A local Python HTTP server demonstrating static files, form submissions, and request monitoring.">
+    <title>Home | Local HTTP Data Analyzer</title>
+    <link rel="icon" href="/favicon.ico?v=2">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="nav-wrap">
+            <a class="brand" href="/">CN Network Lab</a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a href="/" aria-current="page">Home</a>
+                <a href="about.html">About</a>
+                <a href="/dashboard">Dashboard</a>
+                <a href="/files">File transfer</a>
+            </nav>
+        </div>
+    </header>
+    <main class="page-wrap">
+        <section class="hero">
+            <p class="eyebrow">Computer Networks · Local Demonstration</p>
+            <h1>A small web server, built to make HTTP visible.</h1>
+            <p class="lead">Explore how a browser requests pages and submits data to a Python server. Analyze text or inspect image metadata, then review the server's request counters.</p>
+            <div class="actions">
+                <a class="btn" href="/submit.html">Analyze text</a>
+                <a class="btn btn-secondary" href="/image_submit.html">Analyze an image</a>
+                <a class="btn btn-secondary" href="/files">Transfer files</a>
+            </div>
+        </section>
+
+        <h2 class="section-heading">Explore the project</h2>
+        <section class="card-grid" aria-label="Project features">
+            <article class="card">
+                <h3>HTTP requests</h3>
+                <p>Request pages and static files with GET, and send form data to the server with POST.</p>
+            </article>
+            <article class="card">
+                <h3>Data analysis</h3>
+                <p>Count text characters, words, and lines, or inspect an uploaded image's format, size, and dimensions.</p>
+            </article>
+            <article class="card">
+                <h3>Request monitoring</h3>
+                <p>View in-memory request and response-code counters on the local dashboard.</p>
+            </article>
+        </section>
+    </main>
+    <footer class="site-footer">Local educational project · Python HTTP server</footer>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Image Analyzer | Local HTTP Data Analyzer</title>
+    <link rel="icon" href="/favicon.ico?v=2">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="nav-wrap">
+            <a class="brand" href="/">CN Network Lab</a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a href="/">Home</a>
+                <a href="/about.html">About</a>
+                <a href="/dashboard">Dashboard</a>
+                <a href="/files">File transfer</a>
+            </nav>
+        </div>
+    </header>
+    <main class="page-wrap">
+        <section class="panel content-panel">
+            <p class="eyebrow">Optional data-analysis feature</p>
+            <h1>Image analyzer</h1>
+            <p>Select an image to submit it to the local server. The server reads its format, file size, and pixel dimensions; it does not save the image.</p>
+            <form action="/image-upload" method="POST" enctype="multipart/form-data">
+                <label for="image_file"><strong>Choose an image</strong></label>
+                <input class="form-control" id="image_file" type="file" name="image_file" accept="image/*" required>
+                <p class="form-help">Supported formats depend on the installed Pillow image libraries.</p>
+                <button type="submit" class="btn">Analyze image</button>
+            </form>
+            <div class="actions">
+                <a class="btn btn-secondary" href="/">Back home</a>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">Image metadata is inspected in memory and is not retained.</footer>
+</body>
+</html>
